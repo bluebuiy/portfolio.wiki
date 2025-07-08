@@ -15,4 +15,7 @@ Additionally, it demonstrates the syntax highlighting capability of the editor.
 I also created debugging facilities for expressions.
 ![](https://raw.githubusercontent.com/bluebuiy/portfolio/refs/heads/main/aoc/expr_debug.png)
 The numerical representation of a record reference is apparent.  
+
+Expressions are transpiled to c++ in shipping builds and dynamically linked at startup.
+
 During expression evaluation, the result of each step is recorded and associated with a token from the expression text.
