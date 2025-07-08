@@ -5,7 +5,7 @@ Here's an example expression in it's editor, inside a data record:
 
 This is a Formula record, which is a representation of a reusable equation.  
 This example demonstrates a subset of the expression language's features:
-* Record name references with $Type:Name$
+* Record name references with \$Type:Name\$.  Name references are converted and stored as their numeric equivalent, so name changes do not break existing references.
 * Constant variables
 * Function evaluation
 * Binary operators
