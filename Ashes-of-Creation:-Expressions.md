@@ -15,7 +15,6 @@ Additionally, it demonstrates the syntax highlighting capability of the editor.
 I also created debugging facilities for expressions.
 ![](https://raw.githubusercontent.com/bluebuiy/portfolio/refs/heads/main/aoc/expr_debug.png)
 The numerical representation of a record reference is apparent.  
+During expression evaluation, the result of each step is recorded and associated with a token from the expression text.  The UI pulls each token's value from the record and displays it.
 
-Expressions are transpiled to c++ in shipping builds and dynamically linked at startup.
-
-During expression evaluation, the result of each step is recorded and associated with a token from the expression text.
+For extra performance, expressions are transpiled to c++ in shipping builds and dynamically linked at startup.  This approximately doubled overall execution speed.  It skips the main switch statement required for evaluating the AST, removes cache misses associated with AST node traversal, and removes overhead of TFunction (UE's version of std::function).
